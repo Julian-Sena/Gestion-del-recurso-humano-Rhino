@@ -1,0 +1,137 @@
+.header-principal {
+  background-color: #1A3B4C;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.seccion-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding: 0 30px;
+  border-bottom: 7px solid #000000;
+  gap: 15px;
+}
+
+.logo-pequeno {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  align-self: center;
+  margin: 15px 0;
+}
+
+.seccion-navegacion {
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 15px;
+  background-color: #1A3B4C;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.75rem;
+  border-right: 5px solid #000000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.seccion-navegacion .nav-btn:first-child {
+  border-left: 5px solid #000000;
+}
+
+.nav-btn:hover {
+  background-color: #3A7880;
+}
+
+.nav-btn.activo {
+  background-color: #D4AF37;
+  color: #000000;
+}
+
+.contenedor-perfil {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.info-usuario {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  color: #FFFFFF;
+}
+
+.info-usuario .nombre {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.info-usuario .rol {
+  font-size: 0.85rem;
+  color: #D4AF37;
+  font-weight: bold;
+}
+
+.btn-cerrar-sesion {
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.btn-cerrar-sesion:hover {
+  color: #D32F2F;
+}
+
+@media (max-width: 1024px) {
+  .nav-btn {
+    font-size: 0.75rem;
+    padding: 10px 2px;
+  }
+}
+
+@media (max-width: 768px) {
+  .seccion-superior {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .contenedor-perfil {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .info-usuario {
+    text-align: center;
+  }
+
+  .seccion-navegacion {
+    flex-direction: column;
+  }
+
+  .nav-btn {
+    width: 100%;
+    border-right: none !important;
+    border-left: none !important;
+    border-bottom: 5px solid #000000;
+    padding: 15px;
+  }
+
+  .nav-btn:last-child {
+    border-bottom: none;
+  }
+}
